@@ -45,11 +45,12 @@ export function KeyedReorder() {
     <article className="keyed-reorder">
       <ToggleButton isActive={isSwapped} onClick={toggleIsSwapped} />
 
-      <h3>Effects rerun on reorder but without remounting (React 19 bug)</h3>
+      <h3>Effects rerun on reorder even though no remounting occurs (fixed in React 19.3)</h3>
       <p>
-        <em>useEffect</em> runs on every toggle for one of the components (not both), even though
-        the components are keyed. Components dont remount as the id doesn't change. This is a bug in
-        React 19. See <a href="https://github.com/react/react/issues/29585">Issue on GH</a>.
+        Before React 19.3, <em>useEffect</em> ran in StrictMode on every toggle for one of the
+        components, even though the components were keyed. The components did not remount, as their
+        ids stayed the same. React 19.3 fixed this. See{' '}
+        <a href="https://github.com/react/react/issues/29585">issue on GitHub</a>.
       </p>
       {isSwapped ? (
         <>
