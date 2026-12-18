@@ -17,6 +17,7 @@
     "exactOptionalPropertyTypes": true,
 
     "isolatedModules": true,
+    "erasableSyntaxOnly": true,
     "moduleDetection": "force",
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": true,

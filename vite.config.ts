@@ -1,5 +1,5 @@
-import react, { reactCompilerPreset } from '@vitejs/plugin-react';
 import babel from '@rolldown/plugin-babel';
+import react, { reactCompilerPreset } from '@vitejs/plugin-react';
 import type { Logger } from 'babel-plugin-react-compiler';
 import { defineConfig } from 'vite';
 

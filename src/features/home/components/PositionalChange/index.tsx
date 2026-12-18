@@ -1,3 +1,5 @@
+// oxlint-disable react/no-multi-comp
+// oxlint-disable react/jsx-no-useless-fragment
 import { useEffect, useReducer } from 'react';
 
 import './styles.css';
@@ -60,11 +62,11 @@ export function PositionalChange() {
       <h3>Remounts on position change</h3>
       <p>
         When <em>ConditionallyRenderedElement</em> is removed, React compares each index in the
-        surrounding <em>Fragment</em>'s list of children against the same index in the new list. At
+        surrounding <em>Fragment</em>’s list of children against the same index in the new list. At
         index 0, it previously detected <em>ConditionallyRenderedElement</em> and now sees{' '}
         <em>Sensor</em>. As those elements are of a different type <em>Sensor</em> gets remounted
         instead of rerendered. If the hidden branch returns <em>Sensor</em> directly without a
-        wrapping <em>Fragment</em>, the conditional's slot itself would change type from{' '}
+        wrapping <em>Fragment</em>, the conditional’s slot itself would change type from{' '}
         <em>Fragment</em> to <em>Sensor</em>, causing React to remount <em>Sensor</em>.
       </p>
       {isVisible ? (
@@ -104,7 +106,7 @@ export function PositionalChange() {
       <p>
         In both branches <em>Sensor</em> has a stable key. When a key is present, React uses that
         key to identify the keyed element, ignoring its position within the sibling list as long as
-        the type remains the same. Since <em>Sensor</em>'s key is the same in both branches, React
+        the type remains the same. Since <em>Sensor</em>’s key is the same in both branches, React
         identifies <em>Sensor</em> as the same instance and rerenders <em>Sensor</em> instead of
         remounting it. Both branches still need to produce the same element type at the top level
         slot, therefore both branches need to be wrapped in <em>Fragment</em>s (or dom-elements). If

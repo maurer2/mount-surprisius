@@ -1,3 +1,4 @@
+// oxlint-disable react/no-multi-comp
 import { useEffect, useReducer } from 'react';
 
 import './styles.css';

@@ -1,7 +1,6 @@
-import { TypeChange } from './components/TypeChange';
-import { PositionalChange } from './components/PositionalChange';
 import { KeyedReorder } from './components/KeyedReorder';
-
+import { PositionalChange } from './components/PositionalChange';
+import { TypeChange } from './components/TypeChange';
 import './styles.css';
 
 export function HomePage() {

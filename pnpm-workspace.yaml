@@ -1,18 +1,11 @@
 allowBuilds:
-  esbuild: true
-
+  esbuild: true # vite
 minimumReleaseAge: 10080 # 7 days
+minimumReleaseAgeExcludePrune: true # drop entries from minimumReleaseAgeExclude upon install if they are old enough
 blockExoticSubdeps: true # no git branch as package url
 minimumReleaseAgeExclude:
-  - "@oxfmt/binding-android-arm-eabi"
-  - "@types/node"
-  - "react"
-  - "react-dom"
-  - "oxlint@1.70.0"
-  - "@oxlint/binding-*"
-
-resolutionMode: highest
-
+  - 'typescript@7.1.2'
+  - '@typescript/typescript-*@7.1.2' # native compiler binaries, patterns are never pruned
 supportedArchitectures:
   cpu:
     - arm64
